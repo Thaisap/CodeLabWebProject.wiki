@@ -38,7 +38,6 @@ Use Case Scenario ![Case1](https://github.com/Thaisap/CodeLabWebProject/blob/mas
  
 Entity Relationship Diagram (ERD) 
 
-![ERD](https://github.com/Thaisap/CodeLabWebProject/blob/master/ERDDiagram.png)
 
  
 	List of Free Software Used
