@@ -38,6 +38,8 @@ Use Case Scenario
  
 Entity Relationship Diagram (ERD) 
 
+![ERD](https://github.com/Thaisap/CodeLabWebProject/blob/master/ERDDiagram.png)
+
  
 	List of Free Software Used
 1.	Lucidchart: ERD Diagram
