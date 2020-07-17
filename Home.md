@@ -32,7 +32,7 @@ o	As a user, I want to schedule a meeting with a tutor to get more help
 o	As a user, I want to select only one class to focus on
 o	As a user, I want to have access to the calendar that provides the availability of tutors
 
-Use Case Scenario 
+Use Case Scenario ![Case1](https://github.com/Thaisap/CodeLabWebProject/blob/master/usecase-diagram%20(1).png)
  
 ![InstrutorUsecase](https://github.com/Thaisap/CodeLabWebProject/blob/master/usecase-diagram2%20(1).png)
  
