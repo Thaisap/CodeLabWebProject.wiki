@@ -34,6 +34,7 @@ o	As a user, I want to have access to the calendar that provides the availabilit
 
 Use Case Scenario 
  
+![InstrutorUsecase](https://github.com/Thaisap/CodeLabWebProject/blob/master/usecase-diagram2%20(1).png)
  
 Entity Relationship Diagram (ERD) 
 
