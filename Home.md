@@ -42,7 +42,6 @@ Entity Relationship Diagram (ERD)
 
 Class Diagram
 
-![Class Diagram](https://github.com/Thaisap/CodeLabWebProject/blob/master/class-diagram3.png)
 
 
  
