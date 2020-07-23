@@ -1,4 +1,4 @@
-![Class Diagram](https://github.com/Thaisap/CodeLabWebProject/blob/master/class-diagram3.png)
+
 A reservation system website for online language lessons
 
 Scope 
