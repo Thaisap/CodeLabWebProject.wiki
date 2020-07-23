@@ -40,6 +40,10 @@ Entity Relationship Diagram (ERD)
 
 ![ERD](https://github.com/Thaisap/CodeLabWebProject/blob/master/CodeLab2020.png)
 
+Class Diagram
+
+
+
  
 	List of Free Software Used
 1.	Lucidchart: ERD Diagram
