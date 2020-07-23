@@ -25,12 +25,12 @@ o	Users have access to a calendar where they can find the date when a tutor is a
 B.	Product requirements  
 
 User Stories 
-o	As a user, I want to enter a correct email 
-o	As a user, I want to navigate on the website and use all the useful resources 
-o	As a user, I want to get feedback after a performance
-o	As a user, I want to schedule a meeting with a tutor to get more help
-o	As a user, I want to select only one class to focus on
-o	As a user, I want to have access to the calendar that provides the availability of tutors
+* As a user, I want to enter a correct email 
+* 	As a user, I want to navigate on the website and use all the useful resources 
+* 	As a user, I want to get feedback after a performance
+* 	As a user, I want to schedule a meeting with a tutor to get more help
+*  	As a user, I want to select only one class to focus on
+*  	As a user, I want to have access to the calendar that provides the availability of tutors
 
 Use Case Scenario ![Case1](https://github.com/Thaisap/CodeLabWebProject/blob/master/usecase-diagram%20(1).png)
  
