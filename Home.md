@@ -47,5 +47,5 @@ Class Diagram
  
 	List of Free Software Used
 1.	Lucidchart: ERD Diagram
-2.	Genmymodel : Use Case Scenario
-3.	
+2.	Genmymodel: Use Case Scenario
+3.	canva.com design logo
